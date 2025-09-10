@@ -1,0 +1,20 @@
+[package]
+name = "web"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+dioxus = { workspace = true, features = ["router"] }
+dioxus-ssr = "0.6.2"
+dotenv = "0.15.0"
+log = "0.4.28"
+theme = { version = "0.0.3", features = ["dio"] }
+tracing = "0.1.41"
+tracing-subscriber = "0.3.20"
+ui = { workspace = true }
+wasm-logger = "0.2.0"
+
+[features]
+default = []
+web = ["dioxus/web"]
+server = ["dioxus/server"]
